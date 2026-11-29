@@ -8,7 +8,7 @@ Review a change made outside AutoFlow (a document change, a small change, an exi
 
 | Step | How | Goal of the step |
 |---|---|---|
-| Work and PR | A work session outside AutoFlow or a person (skipped if the PR already exists) | Make the requested change into a PR |
+| Work and PR | A work session outside AutoFlow or a person | Make the requested change into a PR |
 | Review | The `review` module of autoflow-module, run in a work session by the coordination session | Review the PR |
 
 ## Default quality goal
