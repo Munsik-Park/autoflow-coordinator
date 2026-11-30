@@ -27,8 +27,20 @@ from ended import INVOCATION, PROMPT
 
 KEY = 'module'
 EFFORTS = ('low', 'medium', 'high', 'xhigh', 'max')
-DEFAULTS = {'criterion-reconcile': {'model': 'opus', 'effort': 'high'},
-            'criterion-decision': {'model': 'fable', 'effort': 'high'}}
+DEFAULTS = {'criterion-screen': {'model': 'opus', 'effort': 'high'},
+            'criterion-trace': {'model': 'opus', 'effort': 'high'},
+            'criterion-in-depth': {'model': 'opus', 'effort': 'high'},
+            'criterion-reconcile': {'model': 'opus', 'effort': 'high'},
+            'criterion-decision': {'model': 'fable', 'effort': 'high'},
+            'analysis': {'model': 'sonnet', 'effort': 'high'},
+            'hypothesis': {'model': 'sonnet', 'effort': 'xhigh'},
+            'design': {'model': 'opus', 'effort': 'xhigh'},
+            'plan': {'model': 'opus', 'effort': 'xhigh'},
+            'test-first': {'model': 'opus', 'effort': 'xhigh'},
+            'build': {'model': 'opus', 'effort': 'xhigh'},
+            'audit': {'model': 'opus', 'effort': 'xhigh'},
+            'quality': {'model': 'opus', 'effort': 'xhigh'},
+            'review': {'model': 'sonnet', 'effort': 'high'}}
 SECTION = 'SETTINGS.md > Module settings'
 # The characters a value is written with as it is. Any other value is written quoted: '=' is left out
 # because zsh expands a word that begins with it.

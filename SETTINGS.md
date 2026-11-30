@@ -76,8 +76,8 @@ Which reviewers a review runs is in the workspace's `coordination.md`.
 
 | Key under `.module.<module name>` | Meaning | Without it |
 |---|---|---|
-| `model` | The model the session is started with (`claude --model`) | criterion-reconcile `opus`, criterion-decision `fable`; any other module no flag: Claude Code's own configuration |
-| `effort` | The effort the session is started with (`claude --effort`): one of `low medium high xhigh max` | criterion-reconcile and criterion-decision `high`; any other module no flag: Claude Code's own configuration |
+| `model` | The model the session is started with (`claude --model`) | criterion-screen, criterion-trace, criterion-in-depth, criterion-reconcile, design, plan, test-first, build, audit and quality `opus`; criterion-decision `fable`; analysis, hypothesis and review `sonnet`; any other module no flag: Claude Code's own configuration |
+| `effort` | The effort the session is started with (`claude --effort`): one of `low medium high xhigh max` | criterion-screen, criterion-trace, criterion-in-depth, criterion-reconcile, criterion-decision, analysis and review `high`; hypothesis, design, plan, test-first, build, audit and quality `xhigh`; any other module no flag: Claude Code's own configuration |
 
 The file is a JSON object; `module` is an object holding one object per module name, and a `model` or `effort` is a non-empty string. A `model` holds no U+0000 and is valid Unicode text, so that a command line can carry it. A symlink with no target at the file's place counts as a file that is present. Every key is optional and applies by itself, and other keys are not read. A file without the key `module` sets nothing.
 
