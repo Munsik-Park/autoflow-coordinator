@@ -27,7 +27,8 @@ from ended import INVOCATION, PROMPT
 
 KEY = 'module'
 EFFORTS = ('low', 'medium', 'high', 'xhigh', 'max')
-DEFAULTS = {'criterion-decision': {'model': 'fable', 'effort': 'max'}}
+DEFAULTS = {'criterion-reconcile': {'model': 'opus', 'effort': 'high'},
+            'criterion-decision': {'model': 'fable', 'effort': 'high'}}
 SECTION = 'SETTINGS.md > Module settings'
 # The characters a value is written with as it is. Any other value is written quoted: '=' is left out
 # because zsh expands a word that begins with it.
