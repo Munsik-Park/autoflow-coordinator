@@ -10,7 +10,7 @@ Each step is a new session.
 
 | Step | How | Goal of the step |
 |---|---|---|
-| Analysis | The AutoFlow criterion review group, the criterion decision and the analysis group. criterion-decision runs in a new session each time it runs | Settle whether the problem the issue raises holds and what causes it; decide each change to a criterion's content and each item the criterion review left undecided; find how to resolve the problem the issue raises, starting from the settled account of whether the problem holds and what causes it, or from the issue's criteria; and set the criteria to apply |
+| Analysis | The AutoFlow criterion review group, the criterion decision and the analysis group. criterion-decision decides every point the criterion review leaves in one run, in a new session | Settle whether the problem the issue raises holds and what causes it; decide each change to a criterion's content and each item the criterion review left undecided; find how to resolve the problem the issue raises, starting from the settled account of whether the problem holds and what causes it, or from the issue's criteria; and set the criteria to apply |
 | Implementation and PR | A work session outside AutoFlow | Make a PR that meets the criteria, with the analysis result as input |
 | Review | AutoFlow review | Review the PR |
 
